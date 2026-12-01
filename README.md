@@ -1,5 +1,11 @@
 # Tidehollow — Survive the Drowned Coast
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/danigbest/best-survival-game-20261130/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/danigbest/best-survival-game-20261130/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
+Built for the [make.fun best-survival-game-20261130-2200 bounty](https://make.fun/bounty/best-survival-game-20261130-2200) — $100 in USDC.
+
 A survival game for the make.fun bounty **best-survival-game-20261130-2200**.
 You wake on a drowned coast with an axe, a rumbling stomach and three
 nights ahead of you. Gather wood and stone, build a campfire before dark,
