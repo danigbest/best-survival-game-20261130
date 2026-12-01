@@ -42,5 +42,10 @@ Account: @deni-saputra-2 (wallet 94HBZZawr3DshFHbA3nJ1x8GQbU2ofU145K9dzk7zHiW)
 
 ## Submissions
 
-- (pending) GitHub commit SHA + submission id + validity verdict go here.
+- GitHub commit (text files): **aab52b4564649904563149b6e3a84570e8c8f44c**
+  (local commit 0ff6f8e6a19d35ac5e87d446851792bffdebaa28; push-files creates a
+  GitHub-side commit with a different SHA).
+- Screenshots (4 JPEGs) are binary and cannot go through push-files — they
+  need a browser upload to screenshots/ before submitting.
+- (pending) submission id + validity verdict go here.
   Claim codes are NEVER written here — they go to the user in chat only.
